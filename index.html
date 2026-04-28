@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <section>
+  <h2>1. La Analogía de la Orquesta: El rol de la Unidad de Control</h2>
+  <p>Para mí, la <strong>Unidad de Control (UC)</strong> es la que manda y organiza todo. Si esta unidad falla, la computadora haría trabajos desiguales porque no habría nadie coordinando las cosas correctamente. Aunque los músicos (la <strong>ALU</strong>) sean unos genios, si la <strong>UC</strong> no marca bien el ritmo con el <strong>Reloj</strong> y no mueve bien la partitura por los <strong>Buses</strong>, el resultado sería puro <strong>input lag</strong> y un sistema que no sabe para dónde ir.</p>
+
+  <h2>2. Jerarquía de Ejecución: Registros vs. RAM</h2>
+  <p>Como desarrollador, veo que el tema es la distancia. Los <strong>Registros</strong> son lo que el procesador tiene a mano, ahí cerquita. La <strong>RAM</strong>, por más que sea grande, está más lejos. Cuanto más cerca del <strong>CPU</strong> esté la información, mejor va a ser el rendimiento y la lectura. Si el procesador tiene que ir y volver por los <strong>Buses</strong> a buscar cada dato lejos, mi código o la PC van a funcionar mucho más lento.</p>
+
+  <h2>3. Lógica de Decisión: ¿Cómo entiende el hardware un "if"?</h2>
+  <p>Cuando metemos un <code>if (x > 10)</code>, la <strong>ALU</strong> lo que hace es una comparación o una resta con el número que ya tiene en su memoria o registro. No es que "lee" el código como nosotros, sino que hace la cuenta matemática (resta) para ver si el resultado es mayor, menor o igual. Básicamente, usa la matemática para que el hardware pueda "entender" y decidir qué camino sigue el programa.</p>
+
+  <h2>4. El Ciclo de Instrucción</h2>
+  <p>Esto es lo que pasa todo el tiempo adentro del procesador para que las cosas funcionen:</p>
+  <ul>
+    <li><strong>Fetch (Captar):</strong> Es cuando el procesador sale a buscar la instrucción que tiene que hacer.</li>
+    <li><strong>Decode (Decodificar):</strong> Es cuando la <strong>Unidad de Control</strong> traduce esa instrucción para entender qué es lo que le pidieron.</li>
+    <li><strong>Execute (Ejecutar):</strong> Es cuando la <strong>ALU</strong> se pone a laburar, hace la cuenta o la tarea y suelta el resultado.</li>
+  </ul>
+</section>
+</body>
+</html>
